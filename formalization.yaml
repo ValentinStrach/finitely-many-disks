@@ -96,7 +96,7 @@ fidelity:
     which for a zero radius also excludes a point inside another disc.
 
 review:
-  status: unchecked
+  status: agent-reviewed
   reviewers: []
   notes: >-
     No human review of the formal statements has been made yet. An AI system (Codex, OpenAI) compared
